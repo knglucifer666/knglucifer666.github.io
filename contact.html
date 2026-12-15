@@ -8,7 +8,10 @@
   <meta name="description" content="Contact et réservation du restaurant Le carré : Corniche des Almadies, Dakar. Horaires, téléphone +221 33 823 33 26, WhatsApp, itinéraire et formulaire de réservation." />
   <meta name="theme-color" content="#fffdf7" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="canonical" href="https://knglucifer666.github.io/contact.html" />
+  <link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/contact.html" />
+  <link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/contact.html" />
+  <link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/contact.html" />
+<link rel="canonical" href="https://knglucifer666.github.io/contact.html" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Contact & réservation — Le carré, Almadies, Dakar" />
   <meta property="og:description" content="Contact et réservation du restaurant Le carré : Corniche des Almadies, Dakar. Horaires, téléphone +221 33 823 33 26, WhatsApp, itinéraire et formulaire de réservation." />
@@ -39,6 +42,44 @@
     "sameAs": ["https://www.instagram.com/lecarre.dkr.officiel", "https://www.facebook.com/lecarre.dakar"]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Le Carré a-t-il une terrasse avec vue sur la mer ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Oui. Le Carré est installé sur la Corniche des Almadies, face à l’Atlantique : la terrasse, le salon extérieur et plusieurs tables offrent une vue dégagée sur l’océan." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quand le brunch est-il servi ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Le brunch est servi le samedi et le dimanche de 11h à 15h, à 12 500 FCFA par personne : viennoiseries, œufs brouillés, pancakes, charcuterie, fruits frais, jus d’orange et café." }
+      },
+      {
+        "@type": "Question",
+        "name": "Faut-il réserver une table ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "La réservation est vivement recommandée, en particulier le week-end et pour les groupes. Le plus simple : remplir le formulaire de cette page ou écrire un message WhatsApp au +221 33 823 33 26." }
+      },
+      {
+        "@type": "Question",
+        "name": "Peut-on privatiser Le Carré pour un événement ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Oui. Anniversaire, dîner d’entreprise, mariage ou réception : Le Carré propose des formules sur mesure et un service traiteur. Demandez un devis par WhatsApp au +221 33 823 33 26." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels sont les horaires d’ouverture ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Le restaurant ouvre du lundi au samedi de 12h à 23h et le dimanche de 11h à 22h30. Le week-end, le bar reste ouvert plus tard — à confirmer par téléphone." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels sont les plats signature ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Le thiof grillé, le yassa poulet, le yassa poisson, le risotto aux fruits de mer, le carré burger et le cheesecake figurent parmi les plats les plus cités par les clients." }
+      }
+    ]
+  }
+  </script>
   <script type="module" src="/src/main.js"></script>
 </head>
 
@@ -58,6 +99,7 @@
       </ul>
     </nav>
     <div class="nav-right">
+      <a class="lang-switch" href="/en/contact.html" hreflang="en" lang="en" aria-label="English version">EN</a>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode clair / sombre">☾</button>
       <a class="btn btn-small btn-primary" href="https://wa.me/221338233326?text=Bonjour%20Le%20carr%C3%A9%2C%20je%20souhaite%20r%C3%A9server%20une%20table." target="_blank" rel="noopener">Réserver</a>
       <button class="nav-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
@@ -81,7 +123,13 @@
           </ul>
           <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=14.74098,-17.522516" target="_blank" rel="noopener">Itinéraire sur Google Maps →</a>
         </div>
-        <form class="reserve-form" id="reserveForm">
+        <form
+          class="reserve-form"
+          id="reserveForm"
+          action="https://sendm8.com/f/1vdyze0btn"
+          method="post"
+          accept-charset="utf-8"
+        >
           <h3 class="reserve-title">Réserver une table</h3>
           <div class="field"><label for="rDate">Date</label><input type="date" id="rDate" name="date" /></div>
           <div class="field-row">
@@ -89,9 +137,67 @@
             <div class="field"><label for="rGuests">Couverts</label><select id="rGuests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
           </div>
           <div class="field"><label for="rName">Nom</label><input type="text" id="rName" name="name" placeholder="Votre nom" autocomplete="name" /></div>
-          <a class="btn btn-primary btn-block" id="reserveSend" href="https://wa.me/221338233326" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+          <div class="field"><label for="rEmail">Votre e-mail</label><input type="email" id="rEmail" name="email" placeholder="vous@exemple.fr" autocomplete="email" required /></div>
+          <button type="submit" class="btn btn-primary btn-block" id="reserveSubmit">Envoyer ma demande</button>
+          <p class="form-note" id="reserveStatus" role="status" aria-live="polite">Votre demande part par e-mail au restaurant. Réponse sous 24 h.</p>
+          <a class="btn btn-ghost btn-block" id="reserveSend" href="https://wa.me/221338233326" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
           <p class="form-note">Le message part dans votre WhatsApp — vous gardez la main.</p>
+          <input type="text" name="_gotcha" style="display: none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="hidden" name="_subject" value="Nouvelle demande de réservation — Le carré" />
         </form>
+      </div>
+    </section>
+
+    <section class="section map-section" id="acces" aria-labelledby="acces-titre">
+      <div class="container">
+        <p class="eyebrow">Nous trouver</p>
+        <h2 class="section-title" id="acces-titre">Sur la <em>Corniche des Almadies.</em></h2>
+        <div class="map-wrap">
+          <iframe
+            title="Carte : Le carré, Corniche des Almadies, Dakar"
+            src="https://maps.google.com/maps?q=14.74098,-17.522516&amp;z=16&amp;hl=fr&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="map-note">
+          Face à l’océan, sur la Corniche Ouest des Almadies.
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=14.74098,-17.522516" target="_blank" rel="noopener">Ouvrir dans Google Maps →</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-titre">
+      <div class="container">
+        <p class="eyebrow">Questions fréquentes</p>
+        <h2 class="section-title" id="faq-titre">Tout ce qu’il faut <em>savoir.</em></h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Le Carré a-t-il une terrasse avec vue sur la mer ?</summary>
+            <p>Oui. Le Carré est installé sur la Corniche des Almadies, face à l’Atlantique : la terrasse, le salon extérieur et plusieurs tables offrent une vue dégagée sur l’océan.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quand le brunch est-il servi ?</summary>
+            <p>Le brunch est servi le samedi et le dimanche de 11h à 15h, à 12 500 FCFA par personne : viennoiseries, œufs brouillés, pancakes, charcuterie, fruits frais, jus d’orange et café.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Faut-il réserver une table ?</summary>
+            <p>La réservation est vivement recommandée, en particulier le week-end et pour les groupes. Le plus simple : remplir le formulaire de cette page ou écrire un message WhatsApp au <a href="https://wa.me/221338233326">+221 33 823 33 26</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Peut-on privatiser Le Carré pour un événement ?</summary>
+            <p>Oui. Anniversaire, dîner d’entreprise, mariage ou réception : Le Carré propose des formules sur mesure et un service traiteur. Demandez un devis par WhatsApp au <a href="https://wa.me/221338233326">+221 33 823 33 26</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quels sont les horaires d’ouverture ?</summary>
+            <p>Le restaurant ouvre du lundi au samedi de 12h à 23h et le dimanche de 11h à 22h30. Le week-end, le bar reste ouvert plus tard — à confirmer par téléphone.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quels sont les plats signature ?</summary>
+            <p>Le thiof grillé, le yassa poulet, le yassa poisson, le risotto aux fruits de mer, le carré burger et le cheesecake figurent parmi les plats les plus cités par les clients.</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>

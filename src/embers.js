@@ -7,7 +7,7 @@ export function initEmbers(canvas) {
   let renderer;
   try {
     renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'low-power' });
-  } catch (err) {
+  } catch {
     canvas.style.display = 'none';
     return;
   }

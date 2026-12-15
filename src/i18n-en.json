@@ -1,0 +1,51 @@
+{
+  "galleryAlt": {
+    "11.webp": "Lunch overlooking the ocean",
+    "2.webp": "Fresh fruit plate from the brunch",
+    "scraped-1.webp": "Grilled thiof with fragrant rice",
+    "scraped-3.webp": "Grilled fish and rice, Le carré style",
+    "scraped-8.webp": "Le carré plate: fish, rice, sauce",
+    "ext-dp-2.webp": "Plates to share",
+    "ext-wl.webp": "Grilled fish and salad",
+    "1.webp": "Terrace facing the ocean",
+    "4.webp": "Ocean view from the terrace",
+    "9.webp": "Restaurant dining room",
+    "10.webp": "Covered terrace",
+    "scraped-2.webp": "Shisha in the lounge",
+    "scraped-6.webp": "Lounge corner",
+    "scraped-7.webp": "Terrace lounge",
+    "ext-dp-0.webp": "Indoor lounge",
+    "ext-dp-3.webp": "Seaside terrace",
+    "ext-sg-dakar.webp": "Terrace lounge corner",
+    "ext-sg-terrasse.webp": "The terrace on the Corniche",
+    "scraped-4.webp": "Night lounge",
+    "scraped-5.webp": "Reception room",
+    "ev-last-dance.webp": "The Last Dance poster — 4 September 2026"
+  },
+  "menuCats": {
+    "A Grignoter": "Nibbles",
+    "Entrées et Salades": "Starters & Salads",
+    "Plats Sénégalais": "Senegalese Dishes",
+    "De l'Océan à l'Assiette": "From Ocean to Plate",
+    "Burgers & Sandwichs": "Burgers & Sandwiches",
+    "Les Douceurs": "Desserts",
+    "Boissons Chaudes & Jus": "Hot Drinks & Juices",
+    "Bières & Alcools Blancs": "Beers & White Spirits",
+    "Whiskys & Rhums": "Whiskies & Rums"
+  },
+  "ui": {
+    "themeLight": "Switch to light mode",
+    "themeDark": "Switch to dark mode",
+    "enlarge": "Enlarge photo: ",
+    "reserveIntro": "Hello Le carré, I'd like to book a table.",
+    "guests": "Guests: ",
+    "date": "Date: ",
+    "time": "Time: ",
+    "name": "Name: ",
+    "email": "Email: ",
+    "sending": "Sending…",
+    "sent": "Thank you! Your request has been sent. The restaurant will get back to you shortly.",
+    "sentPending": "Thank you! Your request is saved. The restaurant will receive it once the receiving address is confirmed.",
+    "error": "Sending failed. Please try again or message us on WhatsApp."
+  }
+}

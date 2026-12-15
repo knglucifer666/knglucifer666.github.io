@@ -1,9 +1,87 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://knglucifer666.github.io/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://knglucifer666.github.io/carte.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://knglucifer666.github.io/evenements.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://knglucifer666.github.io/galerie.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://knglucifer666.github.io/avis.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://knglucifer666.github.io/contact.html</loc><lastmod>2026-12-15</lastmod></url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://knglucifer666.github.io/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/en/index.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/carte.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/carte.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/carte.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/carte.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/en/carte.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/carte.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/carte.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/carte.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/evenements.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/evenements.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/evenements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/evenements.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/en/evenements.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/evenements.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/evenements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/evenements.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/galerie.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/galerie.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/galerie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/galerie.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/en/galerie.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/galerie.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/galerie.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/galerie.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/avis.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/avis.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/avis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/avis.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/en/avis.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/avis.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/avis.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/avis.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/contact.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/contact.html" />
+  </url>
+  <url>
+    <loc>https://knglucifer666.github.io/en/contact.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://knglucifer666.github.io/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://knglucifer666.github.io/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knglucifer666.github.io/contact.html" />
+  </url>
 </urlset>

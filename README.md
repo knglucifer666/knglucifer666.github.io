@@ -12,7 +12,9 @@ Thème clair **blanc / or / orange** par défaut, thème sombre d'origine au cho
 | `evenements.html` | Événements, planning hebdomadaire, privatisation, événements passés |
 | `galerie.html`    | Galerie 21 photos filtrables + 3 vidéos                             |
 | `avis.html`       | Avis clients + notes                                                |
-| `contact.html`    | Contact, horaires, itinéraire, formulaire WhatsApp                  |
+| `contact.html`    | Contact, horaires, carte, FAQ, formulaire de réservation            |
+| `en/*.html`       | Les mêmes 6 pages en anglais (+ `en/404.html`)                      |
+| `404.html`        | Page introuvable personnalisée (servie par GitHub Pages)            |
 
 ## Stack
 
@@ -27,8 +29,11 @@ Thème clair **blanc / or / orange** par défaut, thème sombre d'origine au cho
 ```bash
 npm run dev       # serveur de dev (http://localhost:5173)
 npm run build     # build dans dist/
+npm run build:en  # régénère en/*.html depuis les pages FR (dictionnaire)
 npm run preview   # servir le build localement
 npm run format    # Prettier sur src/, vite.config.js, README
+npm run lint      # ESLint (config plate eslint.config.js)
+npm run test:e2e  # build + Playwright (25 tests FR/EN)
 npm run deploy    # alias de deploy:pages (build + push GitHub Pages)
 npm run deploy:pages    # build + push dist/ vers la branche gh-pages
 npm run deploy:netlify  # (legacy) Netlify — bloqué par les crédits du compte
@@ -58,7 +63,49 @@ public/robots.txt, sitemap.xml, og-image.jpg
 vite.config.js              # entrées multi-pages
 netlify.toml                # cache headers (/assets, /fonts, /img)
 scripts/deploy-pages.mjs    # publication sur GitHub Pages (copie dist + git push)
+scripts/build-en.mjs        # génère en/*.html depuis le FR
+scripts/en-dictionary.json  # traductions FR → EN (textes, attributs, WhatsApp…)
+src/i18n-en.json            # chaînes UI anglaises utilisées par main.js
+en/                         # pages anglaises générées (ne pas éditer à la main)
+eslint.config.js            # config ESLint (flat)
+playwright.config.js        # config Playwright (preview 127.0.0.1:4173)
+tests/site.spec.js          # 25 tests E2E : pages, thème, carte, galerie, EN, réservation
 ```
+
+## Réservation — sendm8 (sans compte)
+
+Le formulaire de `contact.html` envoie la demande par e-mail via **sendm8** (gratuit, open source) :
+`action="https://sendm8.com/f/1vdyze0btn"` (ID de formulaire — l'adresse e-mail n'apparaît pas dans le HTML).
+Le propriétaire a confirmé le formulaire ; chaque demande arrive sur `mamadoufall12030@gmail.com`.
+En JS (`main.js`), l'envoi passe par `fetch` avec `Accept: application/json` et un message de statut
+(`#reserveStatus`) s'affiche. Le bouton WhatsApp (`#reserveSend`, lien `wa.me` prérempli) reste disponible.
+Champs : date, heure, couverts, nom, e-mail (obligatoire) + honeypot `_gotcha` et `_subject`.
+
+## Langues (FR / EN)
+
+- Pages françaises à la racine, pages anglaises dans `en/` ; sélecteur `EN`/`FR` dans l'en-tête
+  (`.lang-switch`) et balises `hreflang` + `sitemap.xml` bilingue.
+- `npm run build:en` lit `scripts/en-dictionary.json`, traduit les textes/attributs/liens WhatsApp
+  et écrit `en/*.html`. **Après toute modification du HTML FR : relancer `npm run build:en`.**
+- `main.js` est bilingue : catégories + descriptions de la carte (`desc_en` de `menu.json`),
+  alts de la galerie, libellés du thème, message de réservation (`src/i18n-en.json`).
+
+## SEO & contenu
+
+- JSON-LD `Restaurant` sur chaque page + `FAQPage` sur `contact.html` (6 questions/réponses visibles en `<details>`).
+- Carte Google Maps intégrée (iframe lazy) dans la section « Nous trouver » de `contact.html`.
+- `404.html` : page personnalisée avec lien accueil/carte, `noindex`.
+- `sitemap.xml` : 12 URLs (6 FR + 6 EN) avec alternates `hreflang`.
+
+## Qualité
+
+- `npm run lint` : ESLint 10 (flat config) — 0 erreur.
+- `npm run test:e2e` : 25 tests Playwright (build + preview sur 127.0.0.1:4173) — pages FR/EN,
+  thème clair/sombre persistant, navigation, onglets carte, galerie + lightbox, vidéos, réservation
+  WhatsApp + e-mail (sendm8 intercepté), 404, mobile 390 px.
+- CI : workflow GitHub Actions prêt dans `../deepseek-harness/default-workspace/lecarre-audit/deploy-pages.workflow.draft.yml`
+  (build + publication `gh-pages`). Le pousser demande le scope `workflow` au token gh :
+  `gh auth refresh --scopes workflow`, puis copier le fichier dans `.github/workflows/`.
 
 ## VS Code
 

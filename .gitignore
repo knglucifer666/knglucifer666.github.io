@@ -1,6 +1,8 @@
-﻿node_modules/
+node_modules/
 dist/
 .netlify/
 lighthouse.json
 *.log
 .DS_Store
+test-results/
+playwright-report/

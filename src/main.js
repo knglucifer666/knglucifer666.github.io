@@ -1,10 +1,30 @@
 import './style.css';
 import menuData from './menu.json';
+import enI18n from './i18n-en.json';
 
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const isEN = document.documentElement.lang.startsWith('en');
+const ui = isEN
+  ? enI18n.ui
+  : {
+      themeLight: 'Activer le thème clair',
+      themeDark: 'Activer le mode sombre',
+      enlarge: 'Agrandir la photo : ',
+      reserveIntro: 'Bonjour Le carré, je souhaite réserver une table.',
+      guests: 'Couverts : ',
+      date: 'Date : ',
+      time: 'Heure : ',
+      name: 'Nom : ',
+      email: 'E-mail : ',
+      sending: 'Envoi en cours…',
+      sent: 'Merci ! Votre demande a bien été envoyée. Le restaurant vous répondra rapidement.',
+      sentPending:
+        'Merci ! Votre demande est enregistrée. Le restaurant la recevra dès que l’adresse de réception sera confirmée.',
+      error: 'L’envoi a échoué. Réessayez ou écrivez-nous sur WhatsApp.',
+    };
 
 /* --------------------------------------------------------------------------
    THEME — light (default) / dark (original) toggle, stored in localStorage
@@ -17,7 +37,7 @@ function applyTheme(theme) {
   docEl.dataset.theme = dark ? 'dark' : 'light';
   if (themeToggle) {
     themeToggle.textContent = dark ? '☀' : '☾';
-    themeToggle.setAttribute('aria-label', dark ? 'Activer le thème clair' : 'Activer le mode sombre');
+    themeToggle.setAttribute('aria-label', dark ? ui.themeLight : ui.themeDark);
     themeToggle.setAttribute('aria-pressed', String(dark));
   }
   const meta = document.querySelector('meta[name="theme-color"]');
@@ -27,7 +47,9 @@ function applyTheme(theme) {
 let savedTheme = 'light';
 try {
   savedTheme = localStorage.getItem('lecarre-theme') === 'dark' ? 'dark' : 'light';
-} catch (e) {}
+} catch {
+  /* localStorage indisponible (mode privé) : on reste sur le thème clair */
+}
 applyTheme(savedTheme);
 
 if (themeToggle)
@@ -36,7 +58,9 @@ if (themeToggle)
     applyTheme(next);
     try {
       localStorage.setItem('lecarre-theme', next);
-    } catch (e) {}
+    } catch {
+      /* localStorage indisponible : le choix ne sera pas mémorisé */
+    }
   });
 
 /* --------------------------------------------------------------------------
@@ -95,7 +119,7 @@ if (tabsEl && panelEl) {
             '"><div><h3>' +
             esc(it.name) +
             '</h3><p>' +
-            esc(it.desc_fr) +
+            esc(isEN ? it.desc_en || it.desc_fr : it.desc_fr) +
             '</p></div><span class="price">' +
             esc(it.price) +
             '</span></li>',
@@ -117,7 +141,7 @@ if (tabsEl && panelEl) {
     b.setAttribute('role', 'tab');
     b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
     b.setAttribute('aria-controls', 'menuPanel');
-    b.textContent = cat;
+    b.textContent = isEN ? enI18n.menuCats[cat] || cat : cat;
     b.addEventListener('click', () => selectTab(i));
     tabsEl.appendChild(b);
   });
@@ -166,14 +190,15 @@ if (grid) {
     btn.type = 'button';
     btn.className = 'gallery-item';
     btn.dataset.cat = item.cat;
-    btn.setAttribute('aria-label', 'Agrandir la photo : ' + item.alt);
+    const alt = isEN ? enI18n.galleryAlt[item.src] || item.alt : item.alt;
+    btn.setAttribute('aria-label', ui.enlarge + alt);
     btn.innerHTML =
       '<img src="/img/' +
       item.src +
       '" alt="' +
-      esc(item.alt) +
+      esc(alt) +
       '" loading="lazy" decoding="async" /><span class="gallery-cap" aria-hidden="true">' +
-      esc(item.alt) +
+      esc(alt) +
       '</span>';
     btn.addEventListener('click', () => openLB(i));
     grid.appendChild(btn);
@@ -197,7 +222,7 @@ if (grid) {
 
   function setLB() {
     lbImg.src = '/img/' + gallery[lbIndex].src;
-    lbImg.alt = gallery[lbIndex].alt;
+    lbImg.alt = isEN ? enI18n.galleryAlt[gallery[lbIndex].src] || gallery[lbIndex].alt : gallery[lbIndex].alt;
   }
   function openLB(i) {
     lbIndex = i;
@@ -234,23 +259,55 @@ const rDate = $('#rDate');
 const rTime = $('#rTime');
 const rGuests = $('#rGuests');
 const rName = $('#rName');
+const rEmail = $('#rEmail');
 const rSend = $('#reserveSend');
 const rForm = $('#reserveForm');
+const rStatus = $('#reserveStatus');
 
 if (rForm) {
   function updateReservation() {
-    const parts = ['Bonjour Le carré, je souhaite réserver une table.'];
-    if (rGuests.value) parts.push('Couverts : ' + rGuests.value + '.');
-    if (rDate.value) parts.push('Date : ' + rDate.value + '.');
-    if (rTime.value) parts.push('Heure : ' + rTime.value + '.');
-    if (rName.value.trim()) parts.push('Nom : ' + rName.value.trim() + '.');
+    const parts = [ui.reserveIntro];
+    if (rGuests.value) parts.push(ui.guests + rGuests.value + '.');
+    if (rDate.value) parts.push(ui.date + rDate.value + '.');
+    if (rTime.value) parts.push(ui.time + rTime.value + '.');
+    if (rName.value.trim()) parts.push(ui.name + rName.value.trim() + '.');
+    if (rEmail && rEmail.value.trim()) parts.push(ui.email + rEmail.value.trim() + '.');
     rSend.href = 'https://wa.me/221338233326?text=' + encodeURIComponent(parts.join(' '));
   }
-  [rDate, rTime, rGuests, rName].forEach((el) => el.addEventListener('input', updateReservation));
-  rForm.addEventListener('submit', (e) => {
+  [rDate, rTime, rGuests, rName, rEmail].forEach((el) => el && el.addEventListener('input', updateReservation));
+  rForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     updateReservation();
-    window.open(rSend.href, '_blank', 'noopener');
+    if (rStatus) {
+      rStatus.textContent = ui.sending;
+      rStatus.dataset.state = 'sending';
+    }
+    try {
+      const res = await fetch(rForm.action, {
+        method: 'POST',
+        body: new FormData(rForm),
+        headers: { Accept: 'application/json' },
+      });
+      const result = await res.json();
+      if (result.ok) {
+        if (rStatus) {
+          rStatus.textContent = result.pending === 'confirmation' ? ui.sentPending : ui.sent;
+          rStatus.dataset.state = 'success';
+        }
+        rForm.reset();
+        updateReservation();
+      } else {
+        if (rStatus) {
+          rStatus.textContent = result.error?.message || ui.error;
+          rStatus.dataset.state = 'error';
+        }
+      }
+    } catch {
+      if (rStatus) {
+        rStatus.textContent = ui.error;
+        rStatus.dataset.state = 'error';
+      }
+    }
   });
   updateReservation();
 }
