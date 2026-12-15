@@ -22,7 +22,7 @@ for (const page of PAGES) {
   if (!html.includes('class="lang-switch"')) {
     html = html.replace(
       /(<div class="nav-right">\s*\n)(\s*)(<button class="theme-toggle")/,
-      `$1$2<a class="lang-switch" href="/en/${page}" hreflang="en" lang="en" aria-label="English version">EN</a>\n$2$3`,
+      `$1$2<a class="lang-switch" href="/en/${page}" hreflang="en" lang="en" aria-label="EN — English version">EN</a>\n$2$3`,
     );
   }
   if (page !== '404.html' && !html.includes('rel="alternate"')) {
@@ -152,7 +152,7 @@ for (const page of PAGES) {
     .attr('href', '/' + page)
     .attr('hreflang', 'fr')
     .attr('lang', 'fr')
-    .attr('aria-label', 'Version française')
+    .attr('aria-label', 'FR — Version française')
     .text('FR');
 
   fs.writeFileSync(path.join(root, 'en', page), $.html(), 'utf8');
