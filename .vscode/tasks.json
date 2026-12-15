@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "dev: Vite (HMR)",
+      "type": "shell",
+      "command": "npm.cmd run dev",
+      "isBackground": true,
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "build: Vite",
+      "type": "shell",
+      "command": "npm.cmd run build",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "preview: Vite (dist)",
+      "type": "shell",
+      "command": "npm.cmd run preview",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "format: Prettier",
+      "type": "shell",
+      "command": "npm.cmd run format",
+      "problemMatcher": []
+    },
+    {
+      "label": "deploy: GitHub Pages",
+      "type": "shell",
+      "command": "npm.cmd run deploy:pages",
+      "problemMatcher": []
+    },
+    {
+      "label": "audit: Lighthouse (mobile)",
+      "type": "shell",
+      "command": "lighthouse.cmd https://knglucifer666.github.io/ --output=json --output-path=lighthouse.json --chrome-flags=\"--headless=new --no-sandbox\" --quiet",
+      "problemMatcher": []
+    }
+  ]
+}

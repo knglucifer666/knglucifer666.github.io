@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <script>try{var t=localStorage.getItem("lecarre-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie & vidéos — Le carré, Almadies, Dakar</title>
+  <meta name="description" content="Photos et vidéos du restaurant Le carré à Dakar : plats, terrasse face à l’océan, ambiance, événements et brunch." />
+  <meta name="theme-color" content="#fffdf7" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://knglucifer666.github.io/galerie.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Galerie & vidéos — Le carré, Almadies, Dakar" />
+  <meta property="og:description" content="Photos et vidéos du restaurant Le carré à Dakar : plats, terrasse face à l’océan, ambiance, événements et brunch." />
+  <meta property="og:image" content="https://knglucifer666.github.io/og-image.jpg" />
+  <meta property="og:locale" content="fr_SN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/playfair-display-italic-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/img/1.webp" as="image" type="image/webp" fetchpriority="high" decoding="async" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Le carré",
+    "url": "https://knglucifer666.github.io/",
+    "servesCuisine": ["Sénégalaise", "Internationale", "Méditerranéenne", "Fruits de mer"],
+    "address": { "@type": "PostalAddress", "streetAddress": "Corniche des Almadies", "addressLocality": "Dakar", "postalCode": "10200", "addressCountry": "SN" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 14.74098, "longitude": -17.522516 },
+    "telephone": "+221338233326",
+    "priceRange": "€€€",
+    "acceptsReservations": "https://wa.me/221338233326",
+    "hasMenu": "https://knglucifer666.github.io/carte.html",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "12:00", "closes": "23:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "22:30" }
+    ],
+    "sameAs": ["https://www.instagram.com/lecarre.dkr.officiel", "https://www.facebook.com/lecarre.dakar"]
+  }
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+
+<body class="page page-galerie" id="top">
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="site-nav" id="siteNav">
+    <a class="brand" href="/index.html" aria-label="Le carré — accueil">Le carré<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/index.html">Accueil</a></li>
+        <li><a href="/carte.html">La carte</a></li>
+        <li><a href="/evenements.html">Événements</a></li>
+        <li><a href="/galerie.html" aria-current="page">Galerie</a></li>
+        <li><a href="/avis.html">Avis</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activer le mode sombre" aria-pressed="false" title="Mode clair / sombre">☾</button>
+      <a class="btn btn-small btn-primary" href="https://wa.me/221338233326?text=Bonjour%20Le%20carr%C3%A9%2C%20je%20souhaite%20r%C3%A9server%20une%20table." target="_blank" rel="noopener">Réserver</a>
+      <button class="nav-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+<h1 class="sr-only">Galerie photos et vidéos du restaurant Le carré</h1>
+
+    <section class="section section-paper" id="galerie">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Instants gourmands</p>
+          <h2 class="section-title">Galerie</h2>
+        </div>
+        <div class="gallery-filters" id="galleryFilters" role="group" aria-label="Filtrer la galerie">
+          <button type="button" class="gallery-filter" data-cat="all" aria-pressed="true">Tout</button>
+          <button type="button" class="gallery-filter" data-cat="ambiance" aria-pressed="false">Ambiance</button>
+          <button type="button" class="gallery-filter" data-cat="plats" aria-pressed="false">Plats</button>
+          <button type="button" class="gallery-filter" data-cat="evenements" aria-pressed="false">Événements</button>
+        </div>
+        <div class="gallery" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">En vidéo</p>
+          <h2 class="section-title">Le Carré en mouvement</h2>
+          <p class="lede">Trois regards de clients et de créateurs sur le brunch, la terrasse et l’ambiance du Carré.</p>
+        </div>
+        <div class="video-grid">
+          <button type="button" class="video-card reveal" data-video="eMWy31qrju0" data-title="Brunch au restaurant Le carré" aria-label="Lire la vidéo : Brunch au restaurant Le carré (2 min 1)">
+            <img src="/img/vid-brunch.webp" alt="" width="960" height="540" loading="lazy" decoding="async" />
+            <span class="video-play" aria-hidden="true">▶</span>
+            <span class="video-body"><span class="video-title">Brunch au restaurant Le Carré</span><span class="video-meta">Khady Ndoye · 2:01 · 7,1 k vues</span></span>
+          </button>
+          <button type="button" class="video-card reveal" data-video="a_D1FmhWUHE" data-title="Le Carré Restaurant Dakar" aria-label="Lire la vidéo : Le Carré Restaurant Dakar (1 min 42)">
+            <img src="/img/vid-restaurant.webp" alt="" width="960" height="540" loading="lazy" decoding="async" />
+            <span class="video-play" aria-hidden="true">▶</span>
+            <span class="video-body"><span class="video-title">Le Carré Restaurant Dakar</span><span class="video-meta">Papa Amadou Ndao · 1:42</span></span>
+          </button>
+          <button type="button" class="video-card reveal" data-video="20sJjpqNNaw" data-title="Restaurant le carré — Corniche des Almadies" aria-label="Lire la vidéo : Restaurant le carré — Corniche des Almadies (0 min 33)">
+            <img src="/img/vid-location.webp" alt="" width="960" height="540" loading="lazy" decoding="async" />
+            <span class="video-play" aria-hidden="true">▶</span>
+            <span class="video-body"><span class="video-title">Restaurant le carré — Corniche des Almadies</span><span class="video-meta">Babacar Thiaw · 0:33 · 854 vues</span></span>
+          </button>
+        </div>
+        <p class="video-note">Vidéos YouTube publiques — la lecture ne démarre qu’au clic.</p>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="brand brand-footer">Le carré<span>.</span></p>
+      <p>Cuisine sénégalaise &amp; fusion · Corniche Ouest, Almadies, Dakar</p>
+      <p class="footer-links"><a href="/index.html">Accueil</a> · <a href="/carte.html">La carte</a> · <a href="/evenements.html">Événements</a> · <a href="/galerie.html">Galerie</a> · <a href="/avis.html">Avis</a> · <a href="/contact.html">Contact</a></p>
+      <p>© 2026 Le carré — <a href="#top">Haut de page ↑</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Galerie photo">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Fermer">&times;</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Photo précédente">&larr;</button>
+    <img id="lbImg" alt="" />
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Photo suivante">&rarr;</button>
+  </dialog>
+
+
+</body>
+</html>

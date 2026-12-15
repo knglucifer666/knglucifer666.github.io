@@ -1,0 +1,405 @@
+{
+  "A Grignoter": [
+    {
+      "name": "Pastels de Viande",
+      "desc_fr": "Pâtés feuilletés à la viande épicée",
+      "desc_en": "Spiced meat stuffed puff pastries",
+      "price": "5 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Assiette de Nems",
+      "desc_fr": "Rouleaux de printemps croustillants",
+      "desc_en": "Crispy spring rolls",
+      "price": "6 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Beignets de Crevettes",
+      "desc_fr": "Beignets croustillants",
+      "desc_en": "Crispy prawn fritters",
+      "price": "6 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Tempura de Crevettes",
+      "desc_fr": "Crevettes frites légères",
+      "desc_en": "Lightly fried shrimp tempura",
+      "price": "7 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Chicken Wings",
+      "desc_fr": "Ailes de poulet marinées",
+      "desc_en": "Marinated chicken wings",
+      "price": "7 500 FCFA",
+      "img": ""
+    }
+  ],
+  "Entrées et Salades": [
+    {
+      "name": "Salade Fraîcheur",
+      "desc_fr": "Salade, thon, pommes de terre, carottes râpées, tomates, concombres, pamplemousse, olives noires",
+      "desc_en": "Salad, tuna, potatoes, grated carrots, tomatoes, cucumbers, grapefruit, black olives",
+      "price": "7 000 FCFA",
+      "img": "9.webp"
+    },
+    {
+      "name": "Calamars Sautés au Poivre Vert",
+      "desc_fr": "Calamars sautés, poivre vert, persil",
+      "desc_en": "Sautéed calamari with green pepper and parsley",
+      "price": "7 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Salade Exotique",
+      "desc_fr": "Salade, crevettes, ananas, melon, pamplemousse, maïs, fromage",
+      "desc_en": "Salad, shrimp, pineapple, melon, grapefruit, corn, cheese",
+      "price": "7 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Croustillants de Crevettes",
+      "desc_fr": "Feuille de brique farcie aux crevettes",
+      "desc_en": "Crispy brick pastry stuffed with shrimp",
+      "price": "7 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Salade Grecque",
+      "desc_fr": "Salade, feta, tomates, concombres, oignons, olives noires",
+      "desc_en": "Salad, feta, tomatoes, cucumbers, onions, black olives",
+      "price": "8 000 FCFA",
+      "img": ""
+    }
+  ],
+  "Plats Sénégalais": [
+    {
+      "name": "Plat du Jour",
+      "desc_fr": "Spécialité sénégalaise du jour",
+      "desc_en": "Senegalese daily special",
+      "price": "6 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Yassa Poulet",
+      "desc_fr": "Poulet mariné aux oignons et citron, riz parfumé",
+      "desc_en": "Chicken marinated in onions and lemon, fragrant rice",
+      "price": "6 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Yassa Poisson",
+      "desc_fr": "Poisson mariné aux oignons et citron, riz parfumé",
+      "desc_en": "Fish marinated in onions and lemon, fragrant rice",
+      "price": "7 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Dibi Agneau de Lait",
+      "desc_fr": "Agneau grillé, oignons moutardés",
+      "desc_en": "Grilled young lamb with mustard onions",
+      "price": "13 000 FCFA",
+      "img": ""
+    }
+  ],
+  "De l'Océan à l'Assiette": [
+    {
+      "name": "Linguine Crevettes",
+      "desc_fr": "Pâtes linguine aux crevettes",
+      "desc_en": "Linguine pasta with shrimp",
+      "price": "7 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Brochettes de Gambas Grillées",
+      "desc_fr": "Gambas grillées, sauce maison",
+      "desc_en": "Grilled king prawns with house sauce",
+      "price": "13 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Gambas Sautées Sauce Provençale",
+      "desc_fr": "Gambas sautées, tomate, herbes de Provence",
+      "desc_en": "Sautéed king prawns, tomato, herbs",
+      "price": "13 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Risotto aux Fruits de Mer",
+      "desc_fr": "Riz crémeux aux fruits de mer",
+      "desc_en": "Creamy seafood risotto",
+      "price": "13 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Thiof Grillé (800g)",
+      "desc_fr": "Mérou royal grillé, garniture au choix",
+      "desc_en": "Grilled white grouper, choice of side",
+      "price": "13 500 FCFA",
+      "img": "scraped-1.jpg"
+    },
+    {
+      "name": "Daurade Braisée",
+      "desc_fr": "Daurade entière braisée",
+      "desc_en": "Braised whole sea bream",
+      "price": "14 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Colombo de Gambas",
+      "desc_fr": "Mijoté de gambas aux épices colombo",
+      "desc_en": "Stewed king prawns in colombo spices",
+      "price": "14 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Marmite du Pêcheur",
+      "desc_fr": "Sélection de fruits de mer en sauce",
+      "desc_en": "Fisherman's seafood stew",
+      "price": "15 500 FCFA",
+      "img": ""
+    }
+  ],
+  "Burgers & Sandwichs": [
+    {
+      "name": "Cheese Burger",
+      "desc_fr": "Bœuf, fromage, salade, tomate",
+      "desc_en": "Beef, cheese, lettuce, tomato",
+      "price": "6 500 FCFA",
+      "img": "10.webp"
+    },
+    {
+      "name": "Double Cheese",
+      "desc_fr": "Double steak bœuf, double fromage",
+      "desc_en": "Double beef patty, double cheese",
+      "price": "7 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Chicken Burger Pané",
+      "desc_fr": "Filet de poulet pané, salade, sauce maison",
+      "desc_en": "Breaded chicken fillet, lettuce, house sauce",
+      "price": "7 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Lamb Sandwich",
+      "desc_fr": "Pain kebab, agneau, légumes, salade, sauce cheddar",
+      "desc_en": "Doner bread, lamb, vegetables, salad, cheddar sauce",
+      "price": "8 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Carré Burger",
+      "desc_fr": "Pain fait maison, steak filet de bœuf, jambon de bœuf, oignon confit, fromage",
+      "desc_en": "Homemade bun, beef tenderloin, beef ham, confit onion, cheese",
+      "price": "8 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Lamb Burger",
+      "desc_fr": "Steak agneau, légumes, sauce fromage, frites",
+      "desc_en": "Lamb patty, vegetables, cheese sauce, fries",
+      "price": "9 000 FCFA",
+      "img": ""
+    }
+  ],
+  "Les Douceurs": [
+    {
+      "name": "Crêpe Nature / Sucre / Nutella",
+      "desc_fr": "Crêpe fine, garnitures au choix",
+      "desc_en": "Thin crepe (plain, sugar, or Nutella)",
+      "price": "4 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Coupe de Glace Maison (4 boules)",
+      "desc_fr": "Vanille, fraise, chocolat, mangue, cookies caramel, coco",
+      "desc_en": "Homemade ice cream – 4 flavors",
+      "price": "5 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Salade de Fruits Frais",
+      "desc_fr": "Méli-mélo de fruits de saison",
+      "desc_en": "Mixed seasonal fresh fruit",
+      "price": "5 500 FCFA",
+      "img": "2.webp"
+    },
+    {
+      "name": "Pain Perdu Brioché Vanille",
+      "desc_fr": "Brioche dorée, crème anglaise, glace vanille",
+      "desc_en": "French toast brioche with vanilla ice cream",
+      "price": "6 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Cheesecake Vanille Choco",
+      "desc_fr": "Cheesecake maison, coulis chocolat",
+      "desc_en": "Homemade cheesecake, chocolate drizzle",
+      "price": "6 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Cœur Coulant Chocolat & Glace Vanille",
+      "desc_fr": "Fondant au chocolat, glace vanille",
+      "desc_en": "Chocolate lava cake, vanilla ice cream",
+      "price": "6 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Cheesecake Oreo",
+      "desc_fr": "Cheesecake aux éclats d'Oreo",
+      "desc_en": "Oreo crumble cheesecake",
+      "price": "6 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Tarte au Citron",
+      "desc_fr": "Pâte sablée, crème citronnée",
+      "desc_en": "Shortbread crust, lemon cream",
+      "price": "6 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Dôme du Chef",
+      "desc_fr": "Pâtisserie signature au chocolat",
+      "desc_en": "Chef's signature chocolate dome",
+      "price": "6 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Pancakes Spéculoos ou Chocolat",
+      "desc_fr": "Pancakes moelleux, nappe de spéculoos ou chocolat",
+      "desc_en": "Fluffy pancakes, Biscoff or chocolate",
+      "price": "7 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Pain Perdu Nutella Banane",
+      "desc_fr": "Pain brioché, rondelles de banane, Nutella",
+      "desc_en": "French toast, banana slices, Nutella",
+      "price": "8 000 FCFA",
+      "img": ""
+    }
+  ],
+  "Boissons Chaudes & Jus": [
+    {
+      "name": "Expresso",
+      "desc_fr": "Café riche et intense",
+      "desc_en": "Rich and intense espresso",
+      "price": "2 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Café / Cappuccino / Chocolat Chaud / Thé",
+      "desc_fr": "Boissons chaudes classiques",
+      "desc_en": "Classic hot beverages",
+      "price": "2 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Jus d'Orange ou Citron Pressé",
+      "desc_fr": "Jus de fruits frais pressés",
+      "desc_en": "Freshly squeezed juice",
+      "price": "3 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Jus Locaux (Bissap, Bouye, Gingembre)",
+      "desc_fr": "Jus locaux rafraîchissants",
+      "desc_en": "Refreshing local juices",
+      "price": "2 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Milkshakes",
+      "desc_fr": "Lait brassé et glacé",
+      "desc_en": "Blended ice cream & milk",
+      "price": "6 000 FCFA",
+      "img": ""
+    }
+  ],
+  "Bières & Alcools Blancs": [
+    {
+      "name": "Flag",
+      "desc_fr": "Bière de 33cl",
+      "desc_en": "Lager 33cl",
+      "price": "2 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Gazelle / Heineken / Sagres",
+      "desc_fr": "Bière locale ou étrangère",
+      "desc_en": "Local or imported beer",
+      "price": "3 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Desperados",
+      "desc_fr": "Bière aromatisée tequila",
+      "desc_en": "Tequila-flavored beer",
+      "price": "3 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Smirnoff / Gordons",
+      "desc_fr": "Verre de Vodka / Gin",
+      "desc_en": "Glass of Vodka / Gin",
+      "price": "3 500 FCFA",
+      "img": "11.webp"
+    },
+    {
+      "name": "Bombay Gin / Beefeater",
+      "desc_fr": "Verre de Gin Premium",
+      "desc_en": "Glass of Premium Gin",
+      "price": "4 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Vodka Absolut",
+      "desc_fr": "Verre de Vodka Premium",
+      "desc_en": "Glass of Premium Vodka",
+      "price": "5 000 FCFA",
+      "img": ""
+    }
+  ],
+  "Whiskys & Rhums": [
+    {
+      "name": "Bacardi / Saint James Blanc",
+      "desc_fr": "Verre de Rhum Blanc",
+      "desc_en": "Glass of White Rum",
+      "price": "3 500 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Bacardi Brun / Balantin's",
+      "desc_fr": "Verre de Rhum Brun / Whisky",
+      "desc_en": "Glass of Dark Rum / Whisky",
+      "price": "4 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "J&B / Jack Daniels / Red Label",
+      "desc_fr": "Verre de Whisky Premium",
+      "desc_en": "Glass of Premium Whisky",
+      "price": "5 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Glenfiddich 12",
+      "desc_fr": "Verre de Single Malt Écossais",
+      "desc_en": "Glass of Scottish Single Malt",
+      "price": "7 000 FCFA",
+      "img": ""
+    },
+    {
+      "name": "Chivas 12 / Black Label",
+      "desc_fr": "Verre de Blended Scotch",
+      "desc_en": "Glass of Blended Scotch",
+      "price": "8 000 FCFA",
+      "img": ""
+    }
+  ]
+}

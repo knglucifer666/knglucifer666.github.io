@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Vite : Chrome (localhost:5173)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "name": "GitHub Pages : Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "https://knglucifer666.github.io/",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}

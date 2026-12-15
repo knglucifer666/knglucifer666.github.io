@@ -1,0 +1,23 @@
+{
+  "name": "lecarre-2026",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write \"src/**/*.{js,css,json}\" vite.config.js README.md",
+    "format:check": "prettier --check \"src/**/*.{js,css,json}\" vite.config.js README.md",
+    "deploy": "npm run deploy:pages",
+    "deploy:pages": "npm run build && node scripts/deploy-pages.mjs",
+    "deploy:netlify": "npm run build && netlify deploy --dir=dist --site=lecarre-2026-preview --prod"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  }
+}

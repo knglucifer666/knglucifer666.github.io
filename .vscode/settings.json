@@ -1,0 +1,49 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.eol": "\n",
+  "html.format.wrapLineLength": 0,
+  "css.lint.unknownAtRules": "ignore",
+  "liveServer.settings.root": "/dist",
+  "liveServer.settings.port": 5500,
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/.netlify": true,
+    "**/package-lock.json": true
+  },
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/.netlify": true
+  },
+  "cSpell.language": "fr,en",
+  "cSpell.words": [
+    "lecarre",
+    "Amadou",
+    "Almadies",
+    "Teranga",
+    "SénéGuide",
+    "Thiéboudienne",
+    "Yassa",
+    "Thiof",
+    "Ndiaye",
+    "Guisse"
+  ],
+  "todo-tree.general.tags": [
+    "TODO",
+    "FIXME",
+    "NOTE"
+  ],
+  "workbench.iconTheme": "material-icon-theme",
+  "emmet.triggerExpansionOnTab": true,
+  "javascript.preferences.quoteStyle": "single",
+  "typescript.preferences.quoteStyle": "single",
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Users\\Call Center\\AppData\\Local\\Programs\\nodejs;C:\\Users\\Call Center\\AppData\\Local\\Programs\\Git\\cmd;C:\\Users\\Call Center\\.local\\bin;${env:PATH}"
+  },
+  "todo-tree.ripgrep.ripgrep": "C:\\Users\\Call Center\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe\\ripgrep-16.0.0-x86_64-pc-windows-msvc\\rg.exe"
+}
